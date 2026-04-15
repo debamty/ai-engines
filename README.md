@@ -88,4 +88,4 @@ sample_student = {
         "Hindi": 67,
     },
 }
-
+```
